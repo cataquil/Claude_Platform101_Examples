@@ -9,7 +9,7 @@ function add(a, b) {
 `;
 
 const response = await client.messages.create({
-  model: "claude-sonnet-5",
+  model: "claude-sonnet-5-5",
   max_tokens: 2048,
   system: "You are a terse senior code reviewer. Give feedback in one paragraph.",
   messages: [

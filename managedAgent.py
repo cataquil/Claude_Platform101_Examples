@@ -8,7 +8,7 @@ client = anthropic.Anthropic()
 
 agent = client.beta.agents.create(
     name="Line Counter",
-    model="claude-opus-5",
+    model="claude-opus-5-5",
     system="You are a helpful agent that completes small file tasks.",
     tools=[
         {"type": "agent_toolset_20260401", "default_config": {"enabled": True}}

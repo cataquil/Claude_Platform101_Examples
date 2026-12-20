@@ -28,7 +28,7 @@ messages = [
 
 while True:
     response = client.messages.create(
-        model="claude-opus-5",
+        model="claude-opus-5-5",
         max_tokens=16000,
         thinking={"type": "adaptive", "display": "summarized"},  # summarized = return a summary of the reasoning
         output_config={"effort": "high"},  # low | medium | high | xhigh | max

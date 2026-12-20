@@ -6,7 +6,7 @@ client = anthropic.Anthropic()
 
 # Call 1: web search — Anthropic runs the search server-side
 search_response = client.messages.create(
-    model="claude-opus-5",
+    model="claude-opus-5-5",
     max_tokens=1024,
     tools=[{"type": "web_search_20260209", "name": "web_search"}],
     messages=[
@@ -22,7 +22,7 @@ for block in search_response.content:
 
 # Call 2: code execution — Claude writes and runs Python in a sandbox
 code_response = client.messages.create(
-    model="claude-opus-5",
+    model="claude-opus-5-5",
     max_tokens=1024,
     tools=[{"type": "code_execution_20260120", "name": "code_execution"}],
     messages=[

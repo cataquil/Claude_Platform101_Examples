@@ -18,7 +18,7 @@ activity_log = """09:12 Refactored proposal sidebar
 15:30 Waiting on legal review of MSA"""
 
 response = client.messages.create(
-    model="claude-opus-5",
+    model="claude-opus-5-5",
     max_tokens=4096,
     container={
         "skills": [
